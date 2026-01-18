@@ -1,0 +1,67 @@
+Título do projeto: Desafio da Produção & Manutenção – Jogo de Negócios com Dados Reais
+1) Cabeçalho de produção
+Cliente: DELTA GOLD Empreendimentos SA.
+Contexto: Treinamento corporativo com miniaturas e simulação da rotina real de manutenção e operação em frotas (mina).
+Arquivos de referência:  
+Documento “Project Description_Rev00 140126.docx” (regras, papéis, frotas, metas, KPIs e mecânicas).
+Planilha “ExportacaoResultadosAmostra_versaoNovaRapida_13012026_1728.xlsx” (resultados de análises de fluidos, severidades, elementos químicos, contagem de partículas, FTIR, TBN/TAN, comentários e ações).
+2) Briefing pedagógico
+Crie um treinamento presencial e interativo (4h a 8h, para 20–40 participantes) que simule 12 meses de operação em 12 rodadas mensais. Cada grupo representa uma frota, toma decisões de manutenção e operação, enfrenta eventos aleatórios, monitora KPIs e precisa bater meta de produção com budget limitado.
+Objetivos de aprendizagem (explícitos):
+Planejar e programar manutenção (MCC, On Condition, Preventiva, Corretiva).
+Usar dados reais de análise de fluidos para guiar decisões (ex.: Ferro, Alumínio, Silício; contagem >4µm/>6µm/>14µm; Classe ISO; FTIR; TBN/TAN; Viscosidade).
+Balancear produção, custo, disponibilidade e backlog, com impacto de falhas críticas (A/B/C).
+Praticar trabalho em equipe, priorização e resposta a eventos.
+3) Regras do jogo (base obrigatória)
+Budget da frota: R$ 1.000/mês; preventiva custa R$ 100; corretiva custa R$ 250 (pode parametrizar).  
+Meta de produção anual por gerente: 144.000 toneladas (50% do potencial 288.000).
+Produção base: cada caminhão ativo entrega 1.000 t/mês; cada dia de falha = –100 t.
+Crítico A (perfuratriz): para a frota inteira → –4.000 t/mês.
+Crítico B (ex.: tratores/carregadeiras): para 2 caminhões → –2.000 t/mês.
+Crítico C (ex.: caminhões): perda estimada 3.000 t/mês do próprio equipamento.
+4) Mecânicas com dados de fluidos (usar a planilha real)
+Integre condições de saúde dos componentes com base no laudo e nos status (Normal / Atenção / Anormal / Crítico). Estas condições modulam probabilidade de falha, lead time de peças e escolha da estratégia:
+Quando status = Crítico: aumentar chance de falhas não planejadas, perda de produção e obrigar decisão (troca/overhaul).
+Contagem de partículas & Classe ISO: se fora do recomendado (p.ex. 21/19/16), gerar eventos de microfiltragem, perdas e custos extras.
+FTIR (oxidação, nitração, sulfatação, água, fuligem), TBN/TAN, viscosidade: criar cards de risco que elevam MTTR ou impõem preventiva obrigatória, com narrativa baseada nos comentários do laudo (ex.: “contaminação externa”, “trocar óleo”, “lavagem do compartimento”).
+Elementos críticos por compartimento (ex.: Fe, Al, Si em engrenagens; TBN/TAN em motor; ISO em hidráulico) devem ser sinalizados nos baralhos e fichas.
+5) Materiais físicos e digitais (produzir para o facilitador)
+Gerar kit completo:
+Tabuleiro (12 meses) com áreas: Produção, Manutenção (budget, preventivas, corretivas), Backlog, KPIs.
+Baralhos (60 cartas) em 6 categorias (Falha não planejada; Sucesso operacional; Logística/Suprimentos; Clima/Ambiente; Gestão/Pessoas; Risco operacional) com gás de fluido atrelado às consequências (ex.: “ISO acima do alvo → microfiltrar”; “FTIR fuligem alta → mistura rica; aumentar corretivas”).
+Fichas dos times (4 frotas: perfuratriz — A; tratores — B; carregadeiras — B; caminhões — C) com campos para produção mensal/acumulada, custos, backlog, DF, MTTR, MTBF.
+Planilha de pontuação e ranking (produção total, custo total, DF médio, backlog final, nº de falhas críticas).
+Slides (PowerPoint) com regras, exemplos e KPIs.
+6) Roteiro do facilitador (passo a passo)
+Abertura (15’): objetivo, papéis, frotas e KPIs.
+Formação dos times (10’): 4 grupos (cada um com: Inspetor, Mecânicos Preventiva/Corretiva, Eng. Planejamento, Ger. Manutenção).
+Planejamento do mês (15’/rodada): escolher estratégia (MCC, On Condition, Preventiva, Corretiva) e política de estoque XYZ (local, fornecedor, fábrica).
+Execução (15’/rodada):  
+“Dado de manutenção”: número acertado = preventiva (R$100); erro = corretiva (R$250).
+Sorteio de carta (considerar severidade do fluido e classe ISO para ajustar probabilidade).
+Atualizar produção, custos, backlog, DF/MTTR/MTBF.
+Avaliação (10’/rodada): checar meta mensal e impactos; decidir melhorias para o próximo mês.
+Encerramento (30’): debrief, lições, crítica à Regra 1 (budget R$1.000/mês) e discussão de centralização vs. descentralização do inspetor (perguntas‑guia).
+7) KPIs e metas do jogo (com base nos docs)
+Produção total vs. meta anual 144.000 t.  
+DF, MTBF, MTTR por frota.
+Backlog (pendências/criticidade).
+Custo total (preventiva/corretiva + eventos/logística).
+Falhas críticas ABC (contagem/mês).
+Saúde do fluido (severidade/elementos/ISO/FTIR/TBN/TAN/viscosidade) conectada a perdas e decisões.
+8) Entregáveis finais (o que o GPT Manus Pro deve gerar)
+Manual do jogo (PDF profissional, linguagem clara, 24 páginas, estrutura: Introdução, Objetivos, Times, Frotas, Regras, Estratégias, Probabilidades, Cartas, Tabuleiro, Fichas, KPIs, Exemplo de rodada, Critérios de vitória).
+Baralho com 60 cartas (texto + ícone + impacto + código), já parametrizado pelo status de fluido (Normal/Atenção/Anormal/Crítico) e pela Classe ISO.
+Tabuleiro A3 (12 meses) + fichas A4 por time (campos e layout industrial).
+Planilha de score (mensal e ranking final).
+Apresentação (20–30 slides) para condução do treinamento.
+9) Estilo visual e linguagem
+Estilo: Industrial Premium (amarelo, preto, cinza metálico); ícones de máquinas, ferramentas, clima, pessoas, risco.
+Tom: prático, técnico, motivador; instruções objetivas para o facilitador.
+Acessibilidade: fontes legíveis; cores com contraste; campos para escrita manual nas fichas.
+10) Instruções finais ao GPT Manus Pro
+Use rigorosamente as regras e parâmetros do documento (budget, custos, perda por falhas, críticos ABC, meta de produção).
+Conecte os eventos e as probabilidades ao estado do fluido, baseando‑se nos status e comentários do laudo (contaminação externa, água, mistura rica, troca de óleo, lavagem de compartimento, microfiltragem) e nos itens analíticos (elementos metálicos, Classe ISO, FTIR, TBN/TAN, viscosidade).
+Gere tabelas de probabilidade parametrizadas por severidade (ex.: Crítico = maior probabilidade de carta de falha, maior MTTR, maior perda).
+Inclua perguntas de reflexão (ex.: centralização x descentralização de inspetores; crítica ao budget fixo; trade‑offs de estoque XYZ).
+Entregue arquivos prontos (textos, layouts e planilhas) para impressão e uso i
